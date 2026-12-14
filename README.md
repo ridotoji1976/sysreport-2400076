@@ -1,4 +1,4 @@
-# sysreport
+# sysreport - Tiện ích giám sát và báo cáo trạng thái Linux
 
 Công cụ dòng lệnh mã nguồn mở viết bằng Bash giúp thu thập thông tin hệ thống Linux và xuất báo cáo ra tệp.
 
