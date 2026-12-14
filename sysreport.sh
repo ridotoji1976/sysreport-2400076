@@ -48,3 +48,16 @@ check_disk_warning() {
 
 collect_basic_info
 check_disk_warning
+
+collect_network_info() {
+    {
+        echo ""
+        echo "--- Địa chỉ IP các card mạng (ip -br addr) ---"
+        ip -br addr
+        echo ""
+        echo "--- Các cổng đang lắng nghe (ss -tuln) ---"
+        ss -tuln
+    } >> "$OUTPUT_FILE"
+}
+
+collect_network_info
