@@ -25,7 +25,7 @@ collect_basic_info() {
         echo "Số tiến trình đang chạy: $(ps -e --no-headers | wc -l)"
         echo ""
         echo "--- Top 5 tiến trình chiếm nhiều RAM nhất ---"
-        ps aux --sort=-%cpu | head -n 6
+        ps aux --sort=-%mem | head -n 6
         echo ""
         echo "--- Người dùng có UID >= 1000 ---"
         awk -F: '$3 >= 1000 {print $1 " (UID=" $3 ", Home=" $6 ")"}' /etc/passwd
