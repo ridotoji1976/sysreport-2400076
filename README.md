@@ -9,3 +9,5 @@ chmod +x sysreport.sh
 
 ## Cách sử dụng
 ./sysreport.sh /duong/dan/bao_cao.txt
+
+Ghi chú: Dự kiến bổ sung báo cáo nhiệt độ CPU ở bản cập nhật sau.
